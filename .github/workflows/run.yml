@@ -5,7 +5,7 @@ env:
 
 on:
   schedule:
-    - cron: '32 14,22 * * *'
+    - cron: '8 14 * * *'
   workflow_dispatch:
 
 jobs:
